@@ -1,3 +1,5 @@
+# has-a.space has been bought by free-names.org. Please go to their registration for this subdomain, or try out owns-a.link, our new subdomain service. This repo will no longer accept pull requests.
+
 <h1 align="center">has-a.space</h1>
 
 <p align="center"><strong>has-a.space</strong> is a free subdomain service made by <a href="https://github.com/doughmination">Clove Twilight</a></p>
